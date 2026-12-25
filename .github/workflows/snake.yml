@@ -1,6 +1,6 @@
 name: Generate contribution snake
 
-on:
+'on':
   schedule:
     # Runs daily at 00:15 UTC.
     - cron: "15 0 * * *"
