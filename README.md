@@ -14,7 +14,7 @@
  
 </div>
  
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./divider.svg" width="100%" alt="">
  
 <p align="center">Hi, I'm <b>Jogendra</b>. I'm a third-year B.Tech student in Artificial Intelligence and Machine Learning,<br>learning by building AI-powered applications and running hands-on experiments.</p>
  
@@ -76,7 +76,7 @@
  
 <img src="./h-project.svg" width="100%" alt="Featured Project">
  
-<a href="https://github.com/pechettijogendra/snapdragon-npu-studio"><img src="./assets/project.svg" width="100%" alt="Snapdragon NPU Studio. MobileNetV2: QNN inference demonstrated. YOLO11: NPU execution under investigation."></a>
+<a href="https://github.com/pechettijogendra/snapdragon-npu-studio"><img src="./project.svg" width="100%" alt="Snapdragon NPU Studio. MobileNetV2: QNN inference demonstrated. YOLO11: NPU execution under investigation."></a>
  
 An experimental AI and computer vision platform exploring hardware-accelerated inference on Qualcomm Snapdragon devices.
  
