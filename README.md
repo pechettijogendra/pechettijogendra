@@ -42,50 +42,43 @@ learning by building AI-powered applications and running hands-on experiments.
 
 <p align="center">
 <sub><b>PROGRAMMING</b></sub><br><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD43B" alt="Python">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white" alt="Java">
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/C-00599C?style=plastic&logo=c&logoColor=white" alt="C">
 
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
 <p align="center">
 <sub><b>WEB DEVELOPMENT</b></sub><br><br>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
-
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js">
+ <img height="40" src="https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white" alt="HTML5">
+  <img height="40" src="https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white" alt="CSS3">
+  <img height="40" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" alt="JavaScript">
+  <img height="40" src="https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=black" alt="React">
+  <img height="40" src="https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white" alt="Vite">
+  <img height="40" src="https://img.shields.io/badge/Three.js-000000?style=plastic&logo=threedotjs&logoColor=white" alt="Three.js">
 </p>
 
 <p align="center">
 <sub><b>AI / ML</b></sub><br><br>
 
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="Machine Learning">
+<img height="60" src="https://img.shields.io/badge/Machine_Learning-FF8C00?style=plastic" alt="Machine Learning">
 
-<img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge" alt="Deep Learning">
+<img height="60" src="https://img.shields.io/badge/Deep_Learning-9B5CFF?style=plastic" alt="Deep Learning">
 
-<img src="https://img.shields.io/badge/Computer_Vision-00897B?style=for-the-badge" alt="Computer Vision">
+<img height="60" src="https://img.shields.io/badge/Computer_Vision-00BFA5?style=plastic" alt="Computer Vision">
 
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img height="60" src="https://img.shields.io/badge/PyTorch-FF5722?style=plastic&logo=pytorch&logoColor=white" alt="PyTorch">
 
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
+<img height="60" src="https://img.shields.io/badge/ONNX-168BFF?style=plastic&logo=onnx&logoColor=white" alt="ONNX">
 
-<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime">
+<img height="60" src="https://img.shields.io/badge/ONNX_Runtime-0066FF?style=plastic" alt="ONNX Runtime">
 
-<img src="https://img.shields.io/badge/Qualcomm_QNN-3253DC?style=for-the-badge&logo=qualcomm&logoColor=white" alt="Qualcomm QNN">
+<img height="60" src="https://img.shields.io/badge/Qualcomm_QNN-536DFE?style=plastic" alt="Qualcomm QNN">
 
-<img src="https://img.shields.io/badge/Snapdragon_NPU-DA291C?style=for-the-badge&logo=snapdragon&logoColor=white" alt="Snapdragon NPU">
+<img height="60" src="https://img.shields.io/badge/Snapdragon_NPU-FF3D32?style=plastic" alt="Snapdragon NPU">
 </p>
 
 <p align="center">
