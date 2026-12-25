@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src=".hero.svg" width="100%" alt="Pechetti Jogendra, AI and machine learning student">
+<img src="./hero.svg" width="100%" alt="Pechetti Jogendra, AI and machine learning student">
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A2B&center=true&vCenter=true&width=600&height=45&lines=Aspiring+Machine+Learning+Engineer;Aspiring+Data+Scientist;Exploring+Computer+Vision+%2B+Edge+AI;Learning+3D+for+the+Web" alt="Aspiring Machine Learning Engineer and Data Scientist">
  
