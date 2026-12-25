@@ -186,7 +186,7 @@ An experimental AI and computer vision platform exploring hardware-accelerated i
 
 <p align="center">
 
-<a href="https://jogendra.vercel.app">
+<a href="https://binary-group-38035788.figma.site/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
 
