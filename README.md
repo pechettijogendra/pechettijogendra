@@ -7,7 +7,7 @@
 <p><b>AI &amp; ML student · Developer · Curious about edge AI and 3D</b></p>
  
 <p>
-<a href="https://jogendra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-e5342f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://binary-group-38035788.figma.site"><img src="https://img.shields.io/badge/Portfolio-e5342f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/pechettijogendra"><img src="https://img.shields.io/badge/GitHub-17171b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="mailto:pechettijogendra@gmail.com"><img src="https://img.shields.io/badge/Email-d9561f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
