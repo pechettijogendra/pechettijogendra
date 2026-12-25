@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./assets/hero.svg" width="100%" alt="Pechetti Jogendra, AI and machine learning student">
+<img src=".hero.svg" width="100%" alt="Pechetti Jogendra, AI and machine learning student">
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A2B&center=true&vCenter=true&width=600&height=45&lines=Aspiring+Machine+Learning+Engineer;Aspiring+Data+Scientist;Exploring+Computer+Vision+%2B+Edge+AI;Learning+3D+for+the+Web" alt="Aspiring Machine Learning Engineer and Data Scientist">
  
@@ -20,7 +20,7 @@
  
 <br>
  
-<img src="./assets/h-about.svg" width="100%" alt="About Me">
+<img src="./h-about.svg" width="100%" alt="About Me">
  
 - **Goal:** grow into a Machine Learning Engineer or Data Scientist.
 - **Also drawn to:** software engineering and product-based companies.
@@ -29,7 +29,7 @@
  
 <br>
  
-<img src="./assets/h-stack.svg" width="100%" alt="Technology Stack">
+<img src="./h-stack.svg" width="100%" alt="Technology Stack">
  
 <p align="center"><sub><b>PROGRAMMING</b></sub><br><br>
 <img src="https://img.shields.io/badge/Python-111114?style=for-the-badge&logo=python&logoColor=ff6a2b" alt="Python">
@@ -66,15 +66,15 @@
  
 <br>
  
-<img src="./assets/h-creative.svg" width="100%" alt="Creative Lab">
+<img src="./h-creative.svg" width="100%" alt="Creative Lab">
  
-<img src="./assets/creative.svg" width="100%" alt="Learning Blender, Three.js and Figma">
+<img src="./creative.svg" width="100%" alt="Learning Blender, Three.js and Figma">
  
 <p align="center">I'm a beginner here, picking up 3D modeling, animation, interface design and 3D web development.</p>
  
 <br>
  
-<img src="./assets/h-project.svg" width="100%" alt="Featured Project">
+<img src="./h-project.svg" width="100%" alt="Featured Project">
  
 <a href="https://github.com/pechettijogendra/snapdragon-npu-studio"><img src="./assets/project.svg" width="100%" alt="Snapdragon NPU Studio. MobileNetV2: QNN inference demonstrated. YOLO11: NPU execution under investigation."></a>
  
@@ -94,7 +94,7 @@ An experimental AI and computer vision platform exploring hardware-accelerated i
  
 <br>
  
-<img src="./assets/h-stats.svg" width="100%" alt="GitHub Signals">
+<img src="./h-stats.svg" width="100%" alt="GitHub Signals">
  
 <p align="center">
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=pechettijogendra&amp;show_icons=true&amp;bg_color=0c0c0f&title_color=ff6a2b&text_color=c9c9d1&icon_color=ffb056&border_color=2a2a30" alt="GitHub statistics">
@@ -114,7 +114,7 @@ An experimental AI and computer vision platform exploring hardware-accelerated i
  
 <br>
  
-<img src="./assets/h-learning.svg" width="100%" alt="Now Exploring">
+<img src="./h-learning.svg" width="100%" alt="Now Exploring">
  
 | AI at the edge | 3D and motion | Design |
 |:--:|:--:|:--:|
@@ -122,7 +122,7 @@ An experimental AI and computer vision platform exploring hardware-accelerated i
  
 <br>
  
-<img src="./assets/h-connect.svg" width="100%" alt="Connect">
+<img src="./h-connect.svg" width="100%" alt="Connect">
  
 <p align="center">
 <a href="https://jogendra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-e5342f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -134,5 +134,5 @@ An experimental AI and computer vision platform exploring hardware-accelerated i
 <img src="https://komarev.com/ghpvc/?username=pechettijogendra&amp;label=PROFILE+VIEWS&amp;color=e5342f&amp;style=for-the-badge" alt="Profile views">
 </p>
  
-<img src="./assets/footer.svg" width="100%" alt="Build, learn, iterate. Thanks for stopping by.">
+<img src="./footer.svg" width="100%" alt="Build, learn, iterate. Thanks for stopping by.">
  
